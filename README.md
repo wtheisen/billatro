@@ -4,7 +4,7 @@ Five independent, themed content expansions for Balatro by William Theisen.
 
 [Explore the interactive collection](https://williamtheisen.com/billatro.html) · [Downloads](https://github.com/wtheisen/billatro/releases) · [Report a bug](https://github.com/wtheisen/billatro/issues)
 
-## Public beta — v0.1.0-beta.2.1
+## Public beta — v0.1.0-beta.2.2
 
 | Expansion | Version | Theme |
 |---|---|---|
@@ -12,9 +12,9 @@ Five independent, themed content expansions for Balatro by William Theisen.
 | Commerce | 0.3.21 | Debt, investment, discounts and selling cards. |
 | Grand Slam | 0.1.17 | Baseball, batting orders, XChips and hand sequencing. |
 | Fantasy | 0.1.32 | Magic, enchantments, seals and demonic summons. |
-| Graveyard | 0.1.3 | Mortality, decay, burial and reanimation. |
+| Graveyard | 0.1.4 | Mortality, decay, burial and reanimation. |
 
-Download the [Public Beta 2 hotfix release assets](https://github.com/wtheisen/billatro/releases/tag/v0.1.0-beta.2.1), not GitHub’s automatically generated source-code archives.
+Download the [Public Beta 2 hotfix 2 release assets](https://github.com/wtheisen/billatro/releases/tag/v0.1.0-beta.2.2), not GitHub’s automatically generated source-code archives.
 
 Install any combination, or download **Billatro-Complete-Collection.zip** to install all five. No expansion requires another.
 
